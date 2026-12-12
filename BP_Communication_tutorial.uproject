@@ -2,5 +2,11 @@
 	"FileVersion": 3,
 	"EngineAssociation": "5.8",
 	"Category": "",
-	"Description": ""
+	"Description": "",
+	"Plugins": [
+		{
+			"Name": "Terminal",
+			"Enabled": true
+		}
+	]
 }
