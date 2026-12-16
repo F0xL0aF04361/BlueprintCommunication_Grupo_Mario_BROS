@@ -1,0 +1,19 @@
+Proyecto Grupal: Diseño de video Juegos I
+
+integrantes del grupo:
+Carlos Alfredo Valladares Espinal - 12251045
+Héctor Daniel Mejia Zavala - 12251036
+Jonas Josue Osorio Vasquez - 12011393
+
+
+Instrucciones para ejecutar el juego:
+Abrir el Archivo de unreal dentro del git llamado "BP_Communication_tutorial".
+Luego darle play dentro de unreal.
+
+Mecanicas implementadas:
+
+Salto simple: Un salto simple activado al presionar "Spacebar" con la capacidad de controlar el personaje en el aire
+
+Plataformas mobiles: Plataformas que se mueven automáticamente y por su cuenta.
+
+
